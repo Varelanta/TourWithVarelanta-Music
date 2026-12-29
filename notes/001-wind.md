@@ -64,6 +64,12 @@
 
 谱页把「在这里隔一下」列为独立批注。作者可以只指出想听出间隔的位置，再由编曲试奏决定松键、延音和休止的组合。
 
+## 听出四拍
+
+首小节原本写成四拍，弹完却要四秒多。把节拍器打开，能听见后半句的一次起音抢到了第三拍末尾。重新试奏时，先用四个等长的拍子定好落点，再调整触键。第二拍的余音留在这一拍里，第四拍的两次触键一重一轻。速度从每分钟 84 拍起，经过开头几小节回到原先的速度。
+
+单独循环第一小节，检查重复的音能不能听清。连听前四小节，检查下一句能不能接上。最后把两次合奏按第三段的起点对齐，复核原先满意的两小节，保留它们的音长、间隔和声部层次。
+
 ## 制作分工
 
 Varelanta 提供旋律、原始演唱、开头分组和分段听感，确定速度与创作方向。Codex 辅助音高分析、时值整理、和声配器试作、采样渲染与校验。演奏使用 [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) 的单音采样。参考了 [Design Orchestral Arrangement](https://github.com/jeffreytse/grimoire-core/blob/main/skills/music/composition/skills/design-orchestral-arrangement/SKILL.md) 的配器方法。
