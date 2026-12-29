@@ -84,6 +84,12 @@
 
 复听时把下一句的第一小节也放进循环。先听钢琴，跟着拍子数过去。再开合奏，听低音的落点和下一件乐器接入的位置。移过小节线以后，旧编号仍留在谱旁，方便比较同一句的两次演奏。
 
+## 先分句，再试拍
+
+上一轮把开头按等长的小节排开，第二句的起音落在了上一小节末尾。重新试奏时，先把作者标的句界写进演奏谱，关掉开头的节拍器。单听钢琴，听每句从哪里开口、在哪里收住，再把伴奏逐件放回去。句中换气时可以有一层弦乐托住。需要听清两句之间的空隙时，低音和旋律一起松开，保留乐器自然衰减的声音。
+
+核对时分别看主旋律与伴奏的起止位置。只要另一个声部在休止里重新起音，听感就可能仍然是连着的。最后把修改处的前一句和后一句一起循环，检查停顿和再起。
+
 ## 制作分工
 
 Varelanta 提供旋律、原始演唱、开头分组和分段听感，确定速度与创作方向。Codex 辅助音高分析、时值整理、和声配器试作、采样渲染与校验。演奏使用 [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) 的单音采样。参考了 [Design Orchestral Arrangement](https://github.com/jeffreytse/grimoire-core/blob/main/skills/music/composition/skills/design-orchestral-arrangement/SKILL.md) 的配器方法。
