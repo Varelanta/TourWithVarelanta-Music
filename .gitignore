@@ -1,0 +1,16 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/RIGHTS.md
+!/humm/
+!/notes/
+!/process/
+/humm/*
+!/humm/001-wind.wav
+/notes/*
+!/notes/001-wind.md
+!/notes/quality.md
+/process/*
+!/process/check_audio.py
+!/process/trace_pitch.py
