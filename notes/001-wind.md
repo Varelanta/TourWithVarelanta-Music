@@ -108,6 +108,12 @@
 
 另一个办法是把首尾相似的两句放在一起听。开头的重复音越唱越有把握，尾声却可以把第二声放轻。听完再从头放一遍，留意最后的落音和最初的起音还能不能彼此照应。
 
+## 只改听出来的地方
+
+这次作者把一次换气从句尾挪到句首，另一处则把长停顿的一部分还给前面的音。先照原来的分句弹钢琴，听清哪里松手、哪里再进。换成合奏后，低音在换气时轻一点，经过音也让一让，留出句尾的余响。
+
+两处修改之间有一段整体稍晚开始。把它和前一稿的起音对齐，再核对音长、强弱与音色，就能听出中间有没有被无意加速。
+
 ## 制作分工
 
 Varelanta 提供旋律、原始演唱、开头分组和分段听感，确定速度与创作方向。Codex 辅助音高分析、时值整理、和声配器试作、采样渲染与校验。演奏使用 [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) 的单音采样。参考了 [Design Orchestral Arrangement](https://github.com/jeffreytse/grimoire-core/blob/main/skills/music/composition/skills/design-orchestral-arrangement/SKILL.md) 的配器方法。
