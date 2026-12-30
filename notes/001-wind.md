@@ -116,6 +116,12 @@
 
 两处修改之间有一段整体稍晚开始。把它和前一稿的起音对齐，再核对音长、强弱与音色，就能听出中间有没有被无意加速。
 
+## 两句之间的停顿
+
+前一句收得早，后一句又晚一点进。把这两处各自写回所属的乐句，连起来听，旋律正好停一拍。合奏里还有低音托着，切到独奏才更容易听清这口气有多长。谱面保留两个休止，方便以后只改其中一句。
+
+另一处用前面已经唱顺的回声作参照。高处的音提早松开，低处的回答仍在原来那一拍进，两次问答就有了相似的呼吸。
+
 ## 制作分工
 
 Varelanta 提供旋律、原始演唱、开头分组和分段听感，确定速度与创作方向。Codex 辅助音高分析、时值整理、和声配器试作、采样渲染与校验。演奏使用 [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) 的单音采样。参考了 [Design Orchestral Arrangement](https://github.com/jeffreytse/grimoire-core/blob/main/skills/music/composition/skills/design-orchestral-arrangement/SKILL.md) 的配器方法。
