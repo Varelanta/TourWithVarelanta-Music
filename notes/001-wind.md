@@ -136,6 +136,12 @@
 
 中段有三次短短的问答。第一遍，旋律刚开口，低音也跟着拨，三次听起来都在催。第二遍让旋律先走两个音，低音等它落下才响。唱的人仍然在原处换气，伴奏换了一个进来的时机。
 
+## 把重音换个地方听
+
+第四段快收尾的时候，低音带着弦乐接连转了四次方向，每次隔三拍。把同一段录音放两遍，一遍每四拍敲一下重音，另一遍每三拍敲一下。三拍的重音跟着低音走，最后正好把钢琴迎进来。于是这一段按三拍记，钢琴接过来时回到四拍。前后两次演奏完全相同。
+
+往后还有一处，和弦也隔三拍换，旋律却拖着一个长音越过去。这里保留了四拍，让和弦在长音底下悄悄变。
+
 ## 制作分工
 
 Varelanta 提供旋律、原始演唱、开头分组和分段听感，确定速度与创作方向。Codex 辅助音高分析、时值整理、和声配器试作、采样渲染与校验。演奏使用 [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) 的单音采样。参考了 [Design Orchestral Arrangement](https://github.com/jeffreytse/grimoire-core/blob/main/skills/music/composition/skills/design-orchestral-arrangement/SKILL.md) 的配器方法。
