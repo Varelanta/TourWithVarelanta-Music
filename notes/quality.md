@@ -17,11 +17,11 @@
 
 ## 运行方法
 
-使用 Python 3.11 或更新版本，安装 [NumPy](https://numpy.org/)、[SciPy](https://scipy.org/) 与 [SoundFile](https://github.com/bastibe/python-soundfile)。在仓库根目录运行以下命令。
+使用 Python 3.11 或更新版本，安装 [NumPy](https://numpy.org/)、[SciPy](https://scipy.org/) 与 [SoundFile](https://github.com/bastibe/python-soundfile)。仓库不含录音。请把示例路径换成你自己的本地音频路径，在仓库根目录运行以下命令。
 
 ```sh
-python process/check_audio.py
-python process/trace_pitch.py
+python process/check_audio.py "/path/to/your-take.wav"
+python process/trace_pitch.py "/path/to/your-take.wav"
 ```
 
 第一条核对原声的校验值、声道、时长和采样峰值。第二条按 15 秒分组，统计可跟踪的帧数及其自相关峰值中位数。原声包含环境音，该值不能判定旋律是否正确。

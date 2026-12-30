@@ -3,11 +3,9 @@
 !/.gitattributes
 !/README.md
 !/RIGHTS.md
-!/humm/
 !/notes/
 !/process/
-/humm/*
-!/humm/001-wind.wav
+/humm/
 /notes/*
 !/notes/001-wind.md
 !/notes/quality.md
