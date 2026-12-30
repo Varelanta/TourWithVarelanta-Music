@@ -122,6 +122,12 @@
 
 另一处用前面已经唱顺的回声作参照。高处的音提早松开，低处的回答仍在原来那一拍进，两次问答就有了相似的呼吸。
 
+## 同一个起音，两次上行
+
+再听录音，开头有两次从低处往上唱。第一回走得近，第二回多走了一步。试着把这两次放进同一个小节，第一次只松一下手，第二次才让回答进来。后面一对重复音也试了两种弹法。第一声轻轻带过，第二声多留一会儿，接下来的上行就有了起点。
+
+有几处听起来像在赶路。作者提议从前一个音里借一点时间给休止。这样下一句照常进，前一句却有了收声的余地。合奏中还要找出跟主奏唱同一个音的乐器，让它们一起松开。留下的低音和房间里的余响，仍能把两句连在一起。
+
 ## 制作分工
 
 Varelanta 提供旋律、原始演唱、开头分组和分段听感，确定速度与创作方向。Codex 辅助音高分析、时值整理、和声配器试作、采样渲染与校验。演奏使用 [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) 的单音采样。参考了 [Design Orchestral Arrangement](https://github.com/jeffreytse/grimoire-core/blob/main/skills/music/composition/skills/design-orchestral-arrangement/SKILL.md) 的配器方法。
